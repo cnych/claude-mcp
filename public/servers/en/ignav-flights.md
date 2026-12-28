@@ -1,6 +1,6 @@
 ---
 name: Ignav Flights
-digest: Live flight prices, booking links, and airport lookup for AI agents and travel apps.
+digest: Look up airports, compare cash and award flights, and get links to book on the seller’s site.
 author: Gus Gordon
 homepage: https://ignav.com/docs/mcp
 repository: https://github.com/gusgordon/ignav-skill
@@ -17,17 +17,15 @@ createTime: 2026-06-17
 featured: false
 ---
 
-Ignav Flights is a hosted MCP server providing live flight data, working booking links, and airport lookup for AI agents and travel apps.
+Ignav Flights is a hosted MCP server. Add [https://ignav.com/mcp](https://ignav.com/mcp) as a Streamable HTTP server and sign in with OAuth or configure an API key. Tool calls require a verified account.
 
-**Features:**
-- Live flight prices
-- Detailed itineraries
-- Working booking links
-- Airport search and lookup
+## Search and choose
 
-**Tools:**
-- `search_airports`: Find airports by name, city, or airport code.
-- `search_flights`: Get live flight prices and booking links.
+- Use `search_airports` to find airport codes. A lookup for Sapporo returns OKD and CTS.
+- Compare cash fares with `search_cheapest_dates` and check itineraries with `search_flights`.
+- Compare one-way award dates with `search_award_cheapest_dates` and check points and taxes with `search_awards`.
+- Once the traveler chooses an itinerary, pass its `ignav_id` to `get_booking_links` for cash or `get_award_booking_links` for awards.
 
-**Usage:**
-Use the remote MCP endpoint: [https://ignav.com/mcp](https://ignav.com/mcp)
+Some links open search results. The traveler confirms the flight and pays on the seller’s site. Ignav does not issue tickets or manage reservations.
+
+A successful search and a successful link lookup use two requests. New accounts get 1,000 successful requests once. [Usage rates](https://ignav.com/pricing) start at $2 per 1,000 paid requests. See the [setup guide](https://ignav.com/docs/mcp) for client configuration.
