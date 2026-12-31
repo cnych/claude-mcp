@@ -10,6 +10,7 @@ This repository contains the source code for [claudemcp.com](https://www.claudem
 
 The following MCP servers are currently documented on the website:
 
+- **[APIPod Multimodal MCP](https://www.apipod.ai/agent)** - Generate images, 4K video, and multilingual audio inside Claude, Claude Code, and Cursor via OAuth 2.1 Remote MCP ($0.20 free starter credit, no API keys)
 - **[Apify MCP](https://www.claudemcp.com/servers/apify-mcp)** - Deploy and interact with Apify Actors for web scraping, data extraction, and automation tasks through the Model Context Protocol
 - **[Backlinks MCP](https://www.claudemcp.com/servers/backlinks-mcp)** - Server for retrieving backlinks information for domains
 - **[Blender MCP](https://github.com/ahujasid/blender-mcp)** - Integration with Blender 3D modeling software
