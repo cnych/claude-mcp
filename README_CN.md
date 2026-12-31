@@ -10,6 +10,7 @@
 
 以下 MCP 服务器目前在网站上有文档记录：
 
+- **[APIPod 多模态 Remote MCP](https://www.apipod.ai/zh-CN/agent)** - 基于 OAuth 2.1 免配 Key 在 Claude Code 与 Cursor 内一键生成图片、4K 视频与音频（首次连接赠 $0.20 体验金）
 - **[Backlinks MCP](https://www.claudemcp.com/servers/backlinks-mcp)** - 用于检索域名反向链接信息的服务器
 - **[Blender MCP](https://github.com/ahujasid/blender-mcp)** - 与 Blender 3D 建模软件的集成
 - **[Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)** - 使用 Brave 搜索引擎的网络搜索功能
